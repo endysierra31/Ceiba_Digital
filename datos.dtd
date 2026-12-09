@@ -1,0 +1,14 @@
+<!-- Estructura del catálogo de servicios de Ceiba Digital -->
+<!ELEMENT catalogo (servicio+)>
+<!ELEMENT servicio (nombre, descripcion, precio, duracion, tecnologias)>
+<!ATTLIST servicio
+  id        ID   #REQUIRED
+  categoria (desarrollo | infraestructura | consultoria) #REQUIRED
+  destacado (si | no) "no">
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+<!ATTLIST precio moneda CDATA #FIXED "DOP">
+<!ELEMENT duracion (#PCDATA)>
+<!ELEMENT tecnologias (tecnologia+)>
+<!ELEMENT tecnologia (#PCDATA)>

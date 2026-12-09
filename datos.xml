@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalogo SYSTEM "datos.dtd">
+<catalogo>
+  <servicio id="s01" categoria="desarrollo" destacado="si">
+    <nombre>Sitio web corporativo</nombre>
+    <descripcion>Sitio rápido y adaptable a móviles, con panel para editar tu contenido sin programar.</descripcion>
+    <precio moneda="DOP">45000</precio>
+    <duracion>3 semanas</duracion>
+    <tecnologias><tecnologia>HTML5</tecnologia><tecnologia>CSS3</tecnologia><tecnologia>WordPress</tecnologia></tecnologias>
+  </servicio>
+  <servicio id="s02" categoria="desarrollo">
+    <nombre>Tienda en línea</nombre>
+    <descripcion>Catálogo, carrito y pagos con tarjeta locales. Incluye reportes de ventas.</descripcion>
+    <precio moneda="DOP">85000</precio>
+    <duracion>6 semanas</duracion>
+    <tecnologias><tecnologia>Shopify</tecnologia><tecnologia>Azul</tecnologia></tecnologias>
+  </servicio>
+  <servicio id="s03" categoria="desarrollo" destacado="si">
+    <nombre>Aplicación móvil</nombre>
+    <descripcion>App para Android e iOS desde un solo código, publicada en ambas tiendas.</descripcion>
+    <precio moneda="DOP">180000</precio>
+    <duracion>10 semanas</duracion>
+    <tecnologias><tecnologia>Flutter</tecnologia><tecnologia>Firebase</tecnologia></tecnologias>
+  </servicio>
+  <servicio id="s04" categoria="infraestructura">
+    <nombre>Migración a la nube</nombre>
+    <descripcion>Movemos tus servidores y archivos a la nube con respaldos automáticos.</descripcion>
+    <precio moneda="DOP">60000</precio>
+    <duracion>4 semanas</duracion>
+    <tecnologias><tecnologia>AWS</tecnologia><tecnologia>Microsoft 365</tecnologia></tecnologias>
+  </servicio>
+  <servicio id="s05" categoria="infraestructura">
+    <nombre>Redes y cableado</nombre>
+    <descripcion>Diseño e instalación de red cableada y wifi para oficinas de hasta 50 puestos.</descripcion>
+    <precio moneda="DOP">38000</precio>
+    <duracion>2 semanas</duracion>
+    <tecnologias><tecnologia>Cat6</tecnologia><tecnologia>Ubiquiti</tecnologia></tecnologias>
+  </servicio>
+  <servicio id="s06" categoria="consultoria" destacado="si">
+    <nombre>Auditoría de ciberseguridad</nombre>
+    <descripcion>Revisamos tus sistemas, encontramos puntos débiles y te entregamos un plan de corrección.</descripcion>
+    <precio moneda="DOP">55000</precio>
+    <duracion>2 semanas</duracion>
+    <tecnologias><tecnologia>OWASP</tecnologia><tecnologia>Nmap</tecnologia></tecnologias>
+  </servicio>
+  <servicio id="s07" categoria="consultoria">
+    <nombre>Automatización con IA</nombre>
+    <descripcion>Chatbots y flujos que responden clientes y procesan documentos por ti.</descripcion>
+    <precio moneda="DOP">70000</precio>
+    <duracion>5 semanas</duracion>
+    <tecnologias><tecnologia>Python</tecnologia><tecnologia>API de Claude</tecnologia></tecnologias>
+  </servicio>
+</catalogo>
